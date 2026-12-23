@@ -1,6 +1,6 @@
 Software engineer with experience in the financial market, IoT systems and artificial intelligence research. I currently work at **B3**, the company that runs the infrastructure of the Brazilian financial market.
 
-I'm also finishing a Computer Science degree at the Federal University of Pelotas, with graduation expected in June 2027. Away from the keyboard, I do powerlifting and boxing.
+I'm also finishing a Computer Science degree at the Federal University of Pelotas. Away from the keyboard, I do powerlifting and boxing.
 
 **[Website](https://leomarotta.github.io)** · **[LinkedIn](https://linkedin.com/in/leonardo-marotta)** · **[Instagram](https://instagram.com/marottaleo)**
 
